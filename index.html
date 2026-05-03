@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MySpaceTattooStudio Tattoo - Arte </title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;600&family=Raleway:wght@200;300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Menu Fixo -->
+    <header class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1 class="logo">MySpaceTattooStudio</h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#gallery" class="nav-link">Galeria</a></li>
+                    <li><a href="#styles" class="nav-link">Estilos</a></li>
+                    <li><a href="#about" class="nav-link">Sobre</a></li>
+                    <li><a href="#testimonials" class="nav-link">Depoimentos</a></li>
+                    <li><a href="#booking" class="nav-link">Agendar</a></li>
+                    <li><a href="#contact" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Hero -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">MySpaceTattooStudio</h1>
+            <p class="hero-subtitle">Arte que fala através da pele</p>
+            <p class="hero-description">Transformamos suas ideias em obras de arte permanentes com excelência e profissionalismo</p>
+            <div class="hero-buttons">
+                <a href="#gallery" class="btn btn-primary">Ver Galeria</a>
+                <a href="#booking" class="btn btn-secondary">Agendar Sessão</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Galeria de Tatuagens -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossas Obras</h2>
+                <p class="section-subtitle">Cada tatuagem é uma expressão única de arte</p>
+            </div>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="blackwork">Blackwork</button>
+                <button class="filter-btn" data-filter="fineline">Fine Line</button>
+                <button class="filter-btn" data-filter="realism">Realismo</button>
+                <button class="filter-btn" data-filter="oldschool">Old School</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="blackwork">
+                    <img src="https://picsum.photos/seed/tattoo1/400/400" alt="Blackwork Tattoo">
+                    <div class="gallery-overlay">
+                        <h3>Blackwork</h3>
+                        <p>Design moderno e minimalista</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fineline">
+                    <img src="https://picsum.photos/seed/tattoo2/400/400" alt="Fine Line Tattoo">
+                    <div class="gallery-overlay">
+                        <h3>Fine Line Floral</h3>
+                        <p>Linhas delicadas e precisas</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="realism">
+                    <img src="https://picsum.photos/seed/tattoo3/400/400" alt="Realism Tattoo">
+                    <div class="gallery-overlay">
+                        <h3>Retrato Realista</h3>
+                        <p>Detalhes impressionantes</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="oldschool">
+                    <img src="https://picsum.photos/seed/tattoo4/400/400" alt="Old School Tattoo">
+                    <div class="gallery-overlay">
+                        <h3>Old School Anchor</h3>
+                        <p>Estilo clássico atemporal</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="blackwork">
+                    <img src="https://picsum.photos/seed/tattoo5/400/400" alt="Blackwork Tattoo">
+                    <div class="gallery-overlay">
+                        <h3>Mandala Blackwork</h3>
+                        <p>Simetria perfeita</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="fineline">
+                    <img src="https://picsum.photos/seed/tattoo6/400/400" alt="Fine Line Tattoo">
+                    <div class="gallery-overlay">
+                        <h3>Fine Line Constelação</h3>
+                        <p>Estrelas e conexões</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estilos de Tatuagem -->
+    <section id="styles" class="styles">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Estilos de Tatuagem</h2>
+                <p class="section-subtitle">Domínio completo em diversas técnicas</p>
+            </div>
+
+            <div class="styles-grid">
+                <div class="style-card">
+                    <div class="style-icon">
+                        <i class="fas fa-shapes"></i>
+                    </div>
+                    <h3>Blackwork</h3>
+                    <p>Preto puro em diferentes densidades, criando contrastes marcantes e designs impactantes.</p>
+                </div>
+                <div class="style-card">
+                    <div class="style-icon">
+                        <i class="fas fa-feather"></i>
+                    </div>
+                    <h3>Fine Line</h3>
+                    <p>Linhas finas e delicadas, ideais para designs minimalistas e detalhes precisos.</p>
+                </div>
+                <div class="style-card">
+                    <div class="style-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Realismo</h3>
+                    <p>Técnica avançada que reproduz imagens com fidelidade fotográfica impressionante.</p>
+                </div>
+                <div class="style-card">
+                    <div class="style-icon">
+                        <i class="fas fa-anchor"></i>
+                    </div>
+                    <h3>Old School</h3>
+                    <p>Estilo tradicional americano com linhas grossas, cores vibrantes e designs clássicos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nós -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Sobre o Artista</h2>
+                    <p class="about-intro">Ainda aprendendo e aperfeiçoando minhas habilidades.</p>
+                    <p class="about-description">Minha jornada no mundo das tattoo , piercings e alargadores,comecou em 2018 quando descobri que a pele era a tela perfeita para expressar criatividade e emoção. Desde então, dediquei-me a aperfeiçoar técnicas e estudar diferentes estilos, buscando sempre superar os limites da arte corporal.</p>
+                    <p class="about-philosophy">Cada tattoo, piercing tem seu valor e significado.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>1000+</h3>
+                            <p>Tatuagens Realizadas</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10+</h3>
+                            <p>Experiência</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p>Satisfação Garantida</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://picsum.photos/seed/artist/500/600" alt="Tattoo Artist">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">O Que Dizem Nossos Clientes</h2>
+                <p class="section-subtitle">Histórias de satisfação e arte transformada</p>
+            </div>
+
+            <div class="testimonials-slider">
+                <div class="testimonial-item active">
+                    <div class="testimonial-content">
+                        <p>"A experiência foi incrível! O artista entendeu exatamente o que eu queria e superou minhas expectativas. A tatuagem ficou perfeita!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://picsum.photos/seed/client1/60/60" alt="Cliente">
+                            <div>
+                                <h4>Maria Silva</h4>
+                                <span>Blackwork Geométrico</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <p>"Profissionalismo e talento em todos os detalhes. O ambiente é limpo e seguro, e o resultado final foi simplesmente impressionante."</p>
+                        <div class="testimonial-author">
+                            <img src="https://picsum.photos/seed/client2/60/60" alt="Cliente">
+                            <div>
+                                <h4>João Santos</h4>
+                                <span>Retrato Realista</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <p>"Minha primeira tatuagem e não poderia ter escolhido melhor! O artista foi paciente, explicou tudo e o resultado ficou maravilhoso."</p>
+                        <div class="testimonial-author">
+                            <img src="https://picsum.photos/seed/client3/60/60" alt="Cliente">
+                            <div>
+                                <h4>Ana Costa</h4>
+                                <span>Fine Line Floral</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-controls">
+                <button class="testimonial-btn prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="testimonial-btn next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agendamento -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Agende Sua Sessão</h2>
+                <p class="section-subtitle">Transforme sua ideia em arte permanente</p>
+            </div>
+
+            <div class="booking-form-container">
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-group">
+                        <label for="name">Nome Completo *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Telefone *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tattoo-description">Descrição da Tatuagem *</label>
+                        <textarea id="tattoo-description" name="tattoo-description" rows="4" required placeholder="Descreva detalhadamente a tatuagem que você deseja..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="style">Estilo Preferido</label>
+                        <select id="style" name="style">
+                            <option value="">Selecione um estilo</option>
+                            <option value="blackwork">Blackwork</option>
+                            <option value="fineline">Fine Line</option>
+                            <option value="realism">Realismo</option>
+                            <option value="oldschool">Old School</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Data Desejada *</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="size">Tamanho Aproximado</label>
+                        <select id="size" name="size">
+                            <option value="">Selecione o tamanho</option>
+                            <option value="pequeno">Pequeno (até 10cm)</option>
+                            <option value="medio">Médio (10-20cm)</option>
+                            <option value="grande">Grande (20-30cm)</option>
+                            <option value="extra-grande">Extra Grande (30cm+)</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Enviar Solicitação</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 class="section-title">Entre em Contato</h2>
+                    <p class="contact-description">Tire suas dúvidas ou agende diretamente pelo WhatsApp</p>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/5519997776604" target="_blank">(11) 99999-9999</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>E-mail</h4>
+                                <a href="mailto:contato@inkstudio.com.br">meduardamarconatto@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Endereço</h4>
+                                <p>Rio das Pedras, 5 - São Paulo, SP</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Horário</h4>
+                                <p> a Sábado: 13h - 20h</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <p>Mapa do Estúdio</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">MySpaceStudio Tattoo</h3>
+                    <p>Arte em Alta Definição</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Links Úteis</h4>
+                        <ul>
+                            <li><a href="#gallery">Galeria</a></li>
+                            <li><a href="#styles">Estilos</a></li>
+                            <li><a href="#booking">Agendar</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Informações</h4>
+                        <ul>
+                            <li><a href="#about">Sobre</a></li>
+                            <li><a href="#contact">Contato</a></li>
+                            <li><a href="#testimonials">Depoimentos</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <h4>Siga-nos</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MySpaceStudio Tattoo. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Imagem -->
+    <div id="imageModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <img id="modalImage" src="" alt="">
+        </div>
+    </div>
+
+    <!-- Modal de Sucesso -->
+    <div id="successModal" class="modal">
+        <div class="modal-content modal-success">
+            <span class="modal-close">&times;</span>
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Solicitação Enviada!</h3>
+            <p>Entraremos em contato em breve para confirmar seu agendamento.</p>
+            <button class="btn btn-primary modal-ok">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
